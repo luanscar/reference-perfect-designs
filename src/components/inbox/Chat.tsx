@@ -4,7 +4,7 @@ import { avatar, messages } from "./data";
 export function Chat() {
   return (
     <section className="flex h-screen min-w-0 flex-1 flex-col bg-background">
-      <header className="flex h-[52px] items-center gap-2.5 px-3">
+      <header className="flex h-14 items-center gap-2.5 px-3">
         <img src={avatar(44)} alt="" className="size-8 rounded-full" />
         <div className="leading-tight">
           <div className="text-sm font-medium">Lorrie Trosdall</div>

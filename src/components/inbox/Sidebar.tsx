@@ -4,7 +4,7 @@ import { avatar } from "./data";
 
 function Item({ icon, label, active, badge, indent }: { icon: ReactNode; label: string; active?: boolean; badge?: number; indent?: boolean }) {
   return (
-    <a href="#" className={`flex h-[34px] items-center gap-2 rounded-lg px-2 text-[15px] ${indent ? "ml-5" : ""} ${active ? "bg-sidebar-accent font-medium text-foreground" : "text-foreground/75 hover:bg-sidebar-accent/60"}`}>
+    <a href="#" className={`flex h-[34px] items-center gap-2 rounded-lg px-2 text-[15px] ${indent ? "ml-4" : ""} ${active ? "bg-sidebar-accent font-medium text-foreground" : "text-foreground/75 hover:bg-sidebar-accent/60"}`}>
       <span className="flex w-5 shrink-0 justify-center">{icon}</span>
       <span className="min-w-0 flex-1 truncate">{label}</span>
       {badge !== undefined && <span className="rounded-md bg-sidebar-accent px-1.5 text-xs text-muted-foreground">{badge}</span>}
@@ -44,7 +44,7 @@ export function Sidebar() {
       <nav className="min-h-0 flex-1 space-y-0.5 overflow-y-auto px-1.5 pt-3">
         <Item icon={<Inbox className="size-4" />} label="My Inbox" badge={3} />
         <div className="flex h-9 items-center gap-2 px-2 text-[15px]"><MessageCircle className="size-4" /><span className="flex-1">Conversations</span><ChevronUp className="size-3.5 text-muted-foreground" /></div>
-        <div className="ml-5 space-y-0.5">
+        <div className="ml-3 space-y-0.5">
           <Item icon={<Inbox className="size-4" />} label="All Conversations" active />
           <Item icon={<AtSign className="size-4" />} label="Mentions" />
           <Item icon={<User className="size-4" />} label="Participating" />

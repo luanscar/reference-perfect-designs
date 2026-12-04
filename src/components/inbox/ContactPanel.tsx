@@ -9,9 +9,9 @@ function Select({ children }: { children: ReactNode }) {
 export function ContactPanel() {
   return (
     <aside className="flex h-screen w-[318px] shrink-0 flex-col overflow-y-auto border-l bg-background">
-      <header className="flex h-12 items-center justify-between px-4"><h2 className="text-[15px] font-medium">Contact</h2><X className="size-4 text-brand" /></header>
+      <header className="flex h-12 shrink-0 items-center justify-between px-4 pt-1"><h2 className="text-[15px] font-medium">Contact</h2><X className="size-4 text-brand" /></header>
       <div className="px-4 pb-4">
-        <img src={avatar(44)} alt="" className="size-12 rounded-xl" />
+        <img src={avatar(44)} alt="" className="mt-4 size-12 rounded-xl object-cover" />
         <div className="mt-2 flex items-center gap-3"><span className="text-[17px] font-medium">Lorrie Trosdall</span><Info className="size-3.5 text-muted-foreground" /><SquareArrowOutUpRight className="size-3.5 text-muted-foreground" /></div>
         <p className="mt-1.5 text-[15px] leading-relaxed">Head of Operations at Northwind Traders. Customer since 2023 and an internal product champion.</p>
         <ul className="mt-2 space-y-1 text-[15px] text-foreground/80">
@@ -27,7 +27,7 @@ export function ContactPanel() {
         </div>
       </div>
       <div className="mx-2 rounded-xl border">
-        <div className="flex h-10 items-center justify-between rounded-t-xl bg-sidebar px-4 text-[15px] font-medium">Conversation Actions<Minus className="size-4 text-brand" /></div>
+        <div className="flex h-11 items-center justify-between rounded-t-xl border-b bg-sidebar px-4 text-[15px] font-medium">Conversation Actions<Minus className="size-4 text-brand" /></div>
         <div className="space-y-2 p-2 pt-4">
           <div className="px-1 text-[15px] font-medium">Assigned Agent</div>
           <Select><img src={avatar(5)} alt="" className="size-5 rounded-full" />Riley Brooks</Select>

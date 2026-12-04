@@ -6,7 +6,7 @@ const icons = { fb: Facebook, ig: Instagram, wa: MessageCircle, web: Monitor, ma
 export function ConversationList() {
   return (
     <section className="flex h-screen w-[338px] shrink-0 flex-col border-r bg-background">
-      <header className="flex h-[52px] items-center gap-2 px-3">
+      <header className="flex h-14 items-center gap-2 px-3">
         <h1 className="text-[17px] font-medium">Conversations</h1>
         <span className="rounded-md bg-sidebar-accent px-1.5 py-0.5 text-[11px] text-foreground/70">Open</span>
         <div className="ml-auto flex gap-1">
