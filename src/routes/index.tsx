@@ -1,23 +1,30 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Sidebar } from "@/components/inbox/Sidebar";
+import { ConversationList } from "@/components/inbox/ConversationList";
+import { Chat } from "@/components/inbox/Chat";
+import { ContactPanel } from "@/components/inbox/ContactPanel";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Conversations — Bay Works" },
+      { name: "description", content: "Bay Works support inbox: conversations, messages and contact details." },
+      { property: "og:title", content: "Conversations — Bay Works" },
+      { property: "og:description", content: "Bay Works support inbox." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="flex h-screen overflow-hidden bg-background text-foreground">
+      <Sidebar />
+      <ConversationList />
+      <Chat />
+      <ContactPanel />
     </div>
   );
 }
