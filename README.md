@@ -1,14 +1,22 @@
-# Welcome to your Lovable project
+# Reference Perfect Designs
+
+Clone essa interface, cada componente deve ser validado após implementação, liste as diferenças e corrija.
+
+Não cometa erros.
+
+Me entregue um Product Design Profissional Web design
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://reference-perfect-designs.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/99025a34-19f7-434b-8b59-d6c0ddb7ac68).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +28,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
